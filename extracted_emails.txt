@@ -1,0 +1,9 @@
+alice.williams@devhub.io
+client.service@business.in
+hr.support@company.org
+john.doe@techworld.com
+marketing.team@brandmedia.co
+michael123@gmail.com
+sales-info@yahoo.com
+support_team@startup.net
+temp.user01@outlook.com
